@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "testing-python-with-pytest",
+      "title": "Testing Python with pytest",
+      "description": "Writing automated unit tests for Python functions with pytest",
+      "path": "assignments/testing-python-with-pytest",
+      "dueDate": "2026-12-09",
+      "attachments": [
+        {
+          "name": "Math utilities",
+          "file": "math_utils.py",
+          "type": "python"
+        },
+        {
+          "name": "Test starter",
+          "file": "test_math_utils.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
